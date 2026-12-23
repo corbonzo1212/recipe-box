@@ -1,0 +1,10 @@
+{
+  "name": "Recipe box",
+  "short_name": "Recipe box",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3f1239",
+  "theme_color": "#3f1239",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
